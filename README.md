@@ -7,6 +7,7 @@ Product management writing and decision-quality skills.
 - `pm-framing-problems.md`: Pressure-tests problem framing, evidence, and hypotheses (includes a prototyping gate).
 - `pm-measuring-outcomes.md`: Defines success criteria with baselines, targets, guardrails, and falsifiers.
 - `pm-narrative-for-decisions.md`: Shapes concise decision narratives with explicit asks and tradeoffs.
+- `create-presentation.md`: Builds branded HTML slide decks in the Presentations folder.
 
 ## Conventions
 
